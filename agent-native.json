@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "onboarding": {
+    "firstRun": "off"
+  },
+  "doctor": {
+    "failOnBuild": false,
+    "dbToolScopingDenylist": {
+      "whatsapp_web_accounts": "Single linked WhatsApp channel account for the deployment. It has no tenant column because one sidecar serves the app, and raw agent SQL tools must not expose the linked JID."
+    }
+  }
+}
