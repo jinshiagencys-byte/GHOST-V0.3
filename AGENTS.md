@@ -1,5 +1,7 @@
 # Chat — Agent Guide
 
+Taking over work in progress? Read `HANDOFF.md` first.
+
 Chat is the minimal chat-first agent-native app. `/` redirects to shared sign-in, then `/home`, the editable Get started page. Chat lives at `/chat`; new chats start there. Actions carry capabilities; screens exist only for durable workflows.
 
 ## Skills
